@@ -1,226 +1,43 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Solar Energy Hub, LLC | Can a rancher lease land for solar and still feed the same herd? | Columbia, Missouri</title>
-<meta name="description" content="Solar Energy Hub is planning a Missouri field trial to help ranchers and solar developers decide whether the same acres can support both cattle grazing and solar power.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310231a'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23f2a81d'/%3E%3C/svg%3E">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Solar Energy Hub, LLC | Cattle and solar on the same acres">
-<meta property="og:description" content="Can a rancher sign a solar lease and still feed the same herd on the same acres? A Missouri field trial to find out.">
-<meta property="og:image" content="https://www.solarenergyhubllc.com/seh-banner.jpg">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Solar Energy Hub is developing agrivoltaics in Missouri: elevated solar, working farmland, livestock research, and resilient rural power.">
+<title>Solar Energy Hub, LLC | Clean power from farmland that keeps farming</title>
 <style>
-:root{--ink:#10231a;--forest:#1e5b34;--leaf:#4c9a3f;--sun:#f2a81d;--blue:#2f6db5;--sage:#f2f6f1;--line:#dfe6dd;--muted:#5b6b62;--white:#fff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Calibri,"Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.55;font-size:18px}
-h1,h2,h3{font-family:Cambria,Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
-h1{font-size:clamp(2.1rem,5vw,3.4rem)}
-h2{font-size:clamp(1.7rem,3.4vw,2.3rem)}
-h3{font-size:1.25rem}
-p{margin:0 0 1em}
-a{color:var(--blue)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header.site{position:sticky;top:0;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);z-index:10}
-header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
-.brand{font-family:Cambria,Georgia,serif;font-weight:700;font-size:1.2rem;color:var(--ink);text-decoration:none}
-nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:.98rem;white-space:nowrap}
-nav a:hover{color:var(--forest);text-decoration:underline}
-.hero{background:linear-gradient(90deg,rgba(16,35,26,.94) 0%,rgba(16,35,26,.82) 42%,rgba(16,35,26,.2) 72%,rgba(16,35,26,0) 100%),url('seh-banner.jpg') 60% 70%/cover no-repeat;color:var(--white);padding:84px 0 96px;min-height:440px;position:relative}
-.hero .art{position:absolute;right:14px;bottom:8px;font-size:.72rem;color:rgba(255,255,255,.75)}
-.hero .wrap{display:block}
-.hero h1{max-width:15em}
-.kicker{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sun);font-weight:700;margin-bottom:14px}
-.hero p.lead{font-size:1.2rem;color:#dbe6df;max-width:34em}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.btn{display:inline-block;padding:13px 22px;border-radius:8px;font-weight:700;text-decoration:none;font-size:1rem}
-.btn.primary{background:var(--sun);color:var(--ink)}
-.btn.ghost{border:2px solid #fff;color:#fff}
-.hero figure{margin:0}
-.hero img{width:100%;height:auto;border-radius:10px;display:block}
-figcaption{font-size:.82rem;color:#b9c9bf;margin-top:8px}
-section{padding:64px 0}
-section.alt{background:var(--sage)}
-#tree svg{display:block;width:100%;height:auto}
-.figures{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-34px;position:relative}
-.fig{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:0 6px 20px rgba(16,35,26,.08)}
-.fig b{display:block;font-family:Cambria,Georgia,serif;font-size:1.7rem;color:var(--forest);line-height:1.1;margin-bottom:6px}
-.fig span{font-size:.95rem;color:var(--muted)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
-.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px}
-section.alt .card{border-color:transparent}
-.card h3{color:var(--forest)}
-.pic{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
-.pic-cap{font-size:.84rem;color:var(--muted);margin-top:8px}
-.legend{list-style:none;padding:0;margin:0}
-.legend li{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
-.num{flex:0 0 30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.95rem;margin-top:2px}
-.phase{border-radius:12px;padding:24px;color:#fff}
-.phase small{display:block;letter-spacing:.12em;text-transform:uppercase;color:var(--sun);font-weight:700;font-size:.78rem;margin-bottom:8px}
-.p-a{background:var(--forest)}.p-b{background:var(--blue)}.p-c{background:#6b7a72}
-.tag{display:inline-block;background:#fff3d6;color:#7a5200;border-radius:6px;padding:2px 8px;font-size:.82rem;font-weight:700;margin-left:6px;vertical-align:middle}
-.cols ul{margin:0;padding-left:1.2em}.cols li{margin-bottom:.6em}
-.note{border-left:4px solid var(--sun);background:#fffaf0;padding:14px 18px;border-radius:0 8px 8px 0;font-size:.98rem;margin-top:18px}
-footer{background:var(--ink);color:#c8d6cd;padding:40px 0;font-size:.92rem}
-footer a{color:#fff}
-.contact-line{font-size:1.15rem}
-.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:14px}
-.spec{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--sage)}
-.spec b{display:block;font-family:Cambria,Georgia,serif;font-size:1.35rem;color:var(--forest);margin-bottom:6px;line-height:1.15}
-.spec span{font-size:.93rem;color:var(--muted)}
-.stack{display:flex;border-radius:8px;overflow:hidden;margin:6px 0 16px;color:#fff;font-weight:700;font-size:.85rem}
-.stack span{padding:12px 8px;text-align:center;line-height:1.2}
-.s1{background:var(--forest)}.s2{background:var(--blue)}.s3{background:var(--sun);color:var(--ink)}
-.src{list-style:none;padding:0;margin:0 0 14px}.src li{margin-bottom:10px;font-size:.98rem}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
-.chip{background:var(--sage);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:.92rem;color:var(--muted)}.chip b{display:block;color:var(--forest);font-size:1.05rem}
-.use{margin-bottom:12px}.use .lab{display:flex;justify-content:space-between;gap:12px;font-size:.95rem}.use .lab b{white-space:nowrap}
-.track{background:#e4ece2;border-radius:6px;height:10px;margin-top:4px;overflow:hidden}.track i{display:block;height:100%;background:var(--forest);border-radius:6px}.track i.g{background:#6b7a72}
-.total{border-top:2px solid var(--ink);padding-top:10px;margin-top:6px;display:flex;justify-content:space-between;font-weight:700}
-.btn.dark{background:var(--forest);color:#fff}
-figure.video{margin:0 0 28px}
-figure.video video{width:100%;height:auto;display:block;border-radius:12px;background:#000;aspect-ratio:16/9}
-figure.video figcaption{color:var(--muted)}
-.hero svg{width:100%;height:auto;border-radius:10px;display:block}
-.way{display:flex;flex-direction:column}.way .btn{margin-top:auto;align-self:flex-start}.way p{margin-bottom:18px}.way h3{margin-bottom:.4em}.way p{font-size:.97rem}
-
-@media (max-width:900px){.hero{background:linear-gradient(rgba(16,35,26,.84),rgba(16,35,26,.84)),url('seh-banner.jpg') 65% center/cover no-repeat;padding:56px 0 64px;min-height:0}.grid2{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}nav a{margin-left:14px}}
-@media (max-width:520px){nav{display:flex;flex-wrap:wrap;gap:4px 14px}nav a{margin-left:0;font-size:.92rem}body{font-size:17px}}
-</style>
-</head>
-<body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="#top">Solar Energy Hub, LLC</a>
-  <nav>
-    <a href="#question">The question</a>
-    <a href="#pilot">The pilot</a>
-    <a href="#offer">What we sell</a>
-    <a href="#looking">Who we're looking for</a>
-    <a href="#team">Team</a>
-    <a href="#investors">Investors</a>
-    <a href="#book">Book a call</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</div></header>
-
+:root{--green:#174b31;--green2:#216443;--gold:#e6ad22;--ink:#18231d;--muted:#5d6a62;--cream:#f6f7f2;--line:#dce4dc;--blue:#eaf1ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);line-height:1.62;background:#fff}a{color:var(--green2)}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{background:var(--green);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff22}nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}.brand{font-weight:800;letter-spacing:.02em;color:#fff;text-decoration:none;font-size:1.08rem}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{color:#eaf4ed;text-decoration:none;font-size:.9rem}.navlinks a:hover{text-decoration:underline}
+.hero{background:linear-gradient(135deg,#123d29,#216443);color:white;padding:86px 0 78px}.eyebrow{color:#f3c75a;text-transform:uppercase;letter-spacing:.13em;font-size:.78rem;font-weight:800}.hero h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.05;max-width:850px;margin:16px 0 20px;letter-spacing:-.04em}.hero p{font-size:1.18rem;color:#e2eee5;max-width:760px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 18px;border-radius:8px;background:var(--gold);color:#17251b;font-weight:800;text-decoration:none}.btn.secondary{background:transparent;border:1px solid #ffffff88;color:white}
+section{padding:66px 0}.section-head{max-width:760px;margin-bottom:28px}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:0 0 12px;letter-spacing:-.025em}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:14px;padding:22px;background:white}.card h3{margin:0 0 8px;font-size:1.12rem}.card p{margin:0;color:var(--muted)}.tag{display:inline-block;font-size:.75rem;font-weight:800;color:var(--green2);background:#e8f1eb;padding:4px 9px;border-radius:99px;margin-bottom:12px}
+.band{background:var(--cream)}.two{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:start}.callout{background:var(--green);color:white;border-radius:16px;padding:26px}.callout h3{margin-top:0}.callout p{color:#e3eee6}.metric{font-size:2.25rem;line-height:1;font-weight:850;color:var(--gold);margin:8px 0}.small{font-size:.88rem;color:var(--muted)}
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{border-top:4px solid var(--gold);padding:18px;background:var(--cream);border-radius:0 0 12px 12px}.step b{display:block;color:var(--green);margin-bottom:8px}
+.status{border-left:5px solid var(--gold);background:#fff9e9;padding:18px 20px;border-radius:8px}.status strong{display:block;margin-bottom:5px}ul{padding-left:1.2rem}li{margin:.35rem 0}.bio{background:var(--blue);border-radius:14px;padding:24px}
+footer{background:#122f21;color:#e3eee6;padding:38px 0}footer a{color:#f4c54d}footer p{margin:.4rem 0}.disclaimer{font-size:.82rem;color:#b8c9bd;max-width:950px;margin-top:18px}
+@media(max-width:760px){.navlinks{display:none}.grid,.two,.roadmap{grid-template-columns:1fr}.hero{padding:64px 0}.wrap{width:min(100% - 30px,1120px)}section{padding:48px 0}}
+</style></head><body>
+<header><div class="wrap"><nav><a class="brand" href="#top">SOLAR ENERGY HUB, LLC</a><div class="navlinks"><a href="#approach">Approach</a><a href="#research">Research pathway</a><a href="#funding">Funding</a><a href="#team">Founder</a><a href="#contact">Contact</a></div></nav></div></header>
 <main id="top">
-<section class="hero" aria-label="Cattle grazing under elevated solar panels on Missouri pasture"><div class="wrap">
-  <div class="kicker">Columbia, Missouri | Pre-seed</div>
-  <h1>Can a rancher sign a solar lease and still feed the same herd on the same acres?</h1>
-  <p class="lead">Solar Energy Hub is planning a Missouri field trial to help ranchers and solar developers decide whether the same acres can support both cattle grazing and solar power.</p>
-  <div class="btns">
-    <a class="btn primary" href="mailto:info@solarenergyhubllc.com?subject=I%20have%20a%20site%20in%20mind">Have a site in mind? Email us</a>
-    <a class="btn ghost" href="#book">Book a call</a>
-  </div>
-</div><span class="art">Illustration</span></section>
-
-<section id="question"><div class="wrap">
-  <h2>Two numbers decide the deal</h2>
-  <div class="grid2">
-    <div class="card"><h3>What the rancher needs to know</h3><p>How much extra hay to buy if less grass grows in the shade, and whether the herd can stay the same size.</p></div>
-    <div class="card"><h3>What the developer needs to know</h3><p>What it costs to raise the panels high enough for cattle, compared with conventional solar on the same land.</p></div>
-  </div>
-  <p class="note">Our proposed Missouri pilot is built to put a number on both.</p>
-</div></section>
-
-<section id="pilot" class="alt"><div class="wrap">
-  <h2>The pilot: 14 rows of elevated panels on cattle pasture</h2>
-  <div class="grid2">
-    <div class="card"><h3>What we will measure</h3><ul>
-      <li>Grass growth under the panels compared with open pasture</li>
-      <li>How cattle use the shade</li>
-      <li>The electricity each row produces</li>
-      <li>The cost of raising the panels compared with a conventional layout</li>
-    </ul></div>
-    <div class="card"><h3>Where it stands</h3><p>The pilot is proposed for central Missouri cattle pasture. We are pricing both layouts and asking the local co-op about grid access and power prices. Total capacity will be confirmed once quotes are in.</p></div>
-  </div>
-</div></section>
-
-<section id="offer"><div class="wrap">
-  <h2>What we sell: a site assessment</h2>
-  <p>A solar developer pays a fixed fee, and we compare three options for the same land:</p>
-  <div class="grid3">
-    <div class="card"><h3>Grazing alone</h3><p>What the ranch earns from cattle on the pasture as it is today.</p></div>
-    <div class="card"><h3>Conventional solar</h3><p>What the land earns from a standard solar project, with grazing reduced or ended.</p></div>
-    <div class="card"><h3>Elevated panels</h3><p>Whether raised panels can make both businesses work on the same acres.</p></div>
-  </div>
-  <p class="note">The pilot gives us the measured grass, shade and power data behind each assessment. Our goal is a developer who comes back to pay for a second site.</p>
-</div></section>
-
-<section id="looking" class="alt"><div class="wrap">
-  <h2>Who we're looking for</h2>
-  <div class="grid2">
-    <div class="card"><h3>A rancher and a solar developer</h3><p>A cattle producer and a solar developer who want to evaluate a pasture together. Developers: is there a pasture you passed on because the owner wanted to keep grazing? We would like to evaluate it, with the rancher's written permission.</p></div>
-    <div class="card"><h3>An early-stage investor</h3><p>An investor who knows agriculture or distributed solar. We are raising a pre-seed round to run the company; pilot construction will be financed separately.</p></div>
-  </div>
-</div></section>
-
-<section id="status"><div class="wrap">
-  <h2>What is real today</h2>
-  <div class="grid2 cols">
-    <div class="card"><h3>Done</h3><ul>
-      <li>Solar Energy Hub, LLC formed in Missouri (July 2026); founder full-time</li>
-      <li>Pilot plan, energy model, business plan and pitch deck</li>
-      <li>SAM.gov federal registration submitted</li>
-      <li>Business bank account and company email in place</li>
-      <li>Member, American Solar Grazing Association</li>
-    </ul></div>
-    <div class="card"><h3>Next</h3><ul>
-      <li>Find one real site, with the rancher's written permission to evaluate it</li>
-      <li>Get quotes for both layouts: elevated and conventional</li>
-      <li>Ask the local co-op about grid access and power prices</li>
-      <li>Separate pilot construction costs from the money needed to run the company</li>
-      <li>National-lab agrivoltaics technical assistance application (January 2027)</li>
-    </ul></div>
-  </div>
-</div></section>
-
-<section id="team" class="alt"><div class="wrap">
-  <h2>Team</h2>
-  <div class="card"><h3>Andrew Fraser, Founder</h3>
-    <p><i>"I want to count grazing days as carefully as I count kilowatt-hours."</i></p>
-    <ul>
-      <li>Founded Solar Energy Hub (2026) to find out whether a Missouri rancher can lease land for solar and still feed the same herd</li>
-      <li>20+ years of precision manufacturing (Central Missouri Subcontracting Enterprises, 2001 to 2025); now full-time on Solar Energy Hub</li>
-      <li>Volunteer Research Assistant, Missouri S&amp;T, Rolla (2008 to 2012): EcoCAR hydrogen fuel-cell and plug-in hybrid research</li>
-      <li>Laboratory Assistant, Bond Life Sciences Center, University of Missouri (2012 to 2013)</li>
-      <li>Member, American Solar Grazing Association</li>
-    </ul></div>
-</div></section>
-
-<section id="investors"><div class="wrap">
-  <h2>For investors: tax benefits</h2>
-  <div class="grid2">
-    <div class="card"><h3>Missouri Angel Investment Tax Credit <span class="tag">New for 2027</span></h3><ul>
-      <li><b>40%</b> state tax credit on a cash investment in an approved Qualified Missouri Business (50% in a rural county, 60% in a certified innovation zone)</li>
-      <li>For investments made on or after <b>January 1, 2027</b></li>
-      <li>Up to $75,000 in credits per investor per business per year, and $300,000 per investor per year; credits are transferable</li>
-      <li>Program cap of $6 million a year in 2027 and 2028</li>
-    </ul>
-    <p class="note">Example: a $25,000 investment could earn up to $10,000 in Missouri tax credits, if Solar Energy Hub is approved. We plan to apply to the Missouri Technology Corporation, and our first close is targeted for Q1 2027.</p></div>
-    <div class="card"><h3>Federal: qualified small business stock</h3><p>Stock of a C corporation issued after July 4, 2025 can exclude 50%, 75% or 100% of the gain when held 3, 4 or 5 years, up to $15 million. Solar Energy Hub is an LLC today; converting before issuing stock is under review with counsel.</p>
-    <p style="font-size:.93rem;color:var(--muted)">Sources: Missouri HB 3231 &amp; 2531 (2026) and the Missouri Technology Corporation; IRC Section 1202 as amended in 2025. Eligibility, approval and final program guidance are pending. This is not tax advice; investors should consult their own tax advisor.</p></div>
-  </div>
-</div></section>
-
-<section id="contact" class="alt"><div class="wrap">
-  <h2>Talk to us</h2>
-  <p class="contact-line">Andrew Fraser, Founder<br>
-  <a href="mailto:info@solarenergyhubllc.com">info@solarenergyhubllc.com</a><br>Columbia, Missouri</p>
-  <p>If you have a site in mind, or you invest in agriculture or distributed solar, write to us. Email to request the investor deck.</p>
-  <div class="btns"><a class="btn dark" href="https://calendly.com/solarenergyhubllc-info" target="_blank" rel="noopener">Book a 30-minute intro call</a></div>
-  <h3 id="book" style="margin-top:28px">Or pick a time right here</h3>
-  <p>Pick a time below. Times show in your own time zone, and I'll call you at the number you give.</p>
-  <div class="calendly-inline-widget" data-url="https://calendly.com/solarenergyhubllc-info?hide_gdpr_banner=1" style="min-width:320px;height:700px;"></div>
-  <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-</div></section>
-</main>
-
-<footer><div class="wrap">
-  <p><b>Solar Energy Hub, LLC</b> | Columbia, Missouri</p>
-  <p>This page describes a plan in development. Figures are planning estimates, not forecasts or guarantees. Nothing here is an offer to sell securities, and nothing here is tax advice; tax credit eligibility depends on state approval. The banner is an illustration, not a photo of a real site.</p>
-</div></footer>
-</body>
-</html>
+<section class="hero"><div class="wrap"><div class="eyebrow">Columbia, Missouri · Pre-seed development</div><h1>Clean power from farmland that keeps farming.</h1><p>Solar Energy Hub is developing an agrivoltaics concept that combines elevated solar canopies with working agricultural land—so energy production and farming can be designed to share the same acres.</p><div class="actions"><a class="btn" href="mailto:info@solarenergyhubllc.com?subject=Solar%20Energy%20Hub%20Investor%20Information">Request investor information</a><a class="btn secondary" href="#approach">Explore the approach</a></div></div></section>
+<section id="approach"><div class="wrap"><div class="section-head"><div class="eyebrow">The concept</div><h2>One working landscape. Multiple potential outputs.</h2><p>The development concept is phased. The initial focus is agrivoltaics and resilient rural power. Renewable fuels and hydrogen are longer-term research goals—not current commercial operations.</p></div><div class="grid">
+<article class="card"><span class="tag">Agriculture</span><h3>Cattle and forage</h3><p>Evaluate whether elevated solar structures can coexist with cattle grazing and forage production. Agricultural performance must be measured in field conditions.</p></article>
+<article class="card"><span class="tag">Energy</span><h3>Solar electricity</h3><p>Develop elevated, sun-tracking solar concepts intended to keep land available for agricultural activity while generating renewable electricity.</p></article>
+<article class="card"><span class="tag">Resilience</span><h3>Energy storage</h3><p>Assess storage options for critical rural loads, including system sizing, operating duration, costs, and vendor availability.</p></article></div></div></section>
+<section class="band" id="research"><div class="wrap two"><div><div class="eyebrow">Research and partner pathway</div><h2>Moving from concept toward an engineered pilot.</h2>
+<p>Solar Energy Hub is in discussions with James McKinion, Founder and CEO of Helical Solar, about a potential equipment-evaluation pathway. Discussions have included Google Meet conversations and the sharing of product brochures, engineering information, and equipment schematics.</p>
+<p>The materials are intended to support review of equipment configuration, site layout, structural requirements, and applicable construction codes with relevant University of Missouri engineering and construction personnel.</p>
+<p>The proposed concept would evaluate equipment across three separate pasture areas associated with the university's beef cattle research program at South Farm.</p>
+<div class="status"><strong>Current status: discussions and engineering review planning</strong>University approvals, research permissions, site authorization, construction review, and written agreements have not been represented as complete. Any installation would depend on the required reviews and approvals.</div></div>
+<aside class="callout"><h3>Why South Farm is relevant</h3><p>The University of Missouri's South Farm includes a Beef Research and Teaching Farm with pasture, forage, grazing, and livestock research capabilities.</p><p class="small" style="color:#d9e8de">Solar Energy Hub's proposed work is distinct from the university's existing agrivoltaics research and would require its own authorization and research plan.</p><p><a href="https://cafnr.missouri.edu/divisions/animal-sciences/animal-sciences-facilities/beef-research-and-teaching-farm/" target="_blank" rel="noopener">University Beef Research and Teaching Farm information</a></p></aside></div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Long-term roadmap</div><h2>Build evidence in stages.</h2><p>Each phase should be evaluated before the next phase is committed. Timing and scale are planning objectives, not guarantees.</p></div><div class="roadmap">
+<div class="step"><b>Stage A · Initial development</b><h3>$500,000 pre-seed target</h3><p>Engineering and feasibility work, prototype and outdoor testing, site and pilot planning, instrumentation, vendor quotes, and preparation for a fully scoped pilot.</p></div>
+<div class="step"><b>Stage B · Permanent project</b><h3>Approximately $10 million planning concept</h3><p>A larger raised-canopy solar and storage installation, subject to engineering, interconnection, permitting, site agreements, partner commitments, and project financing.</p></div>
+<div class="step"><b>Longer-term research</b><h3>Biomass, renewable fuels, and hydrogen</h3><p>Investigate suitable agricultural biomass and other feedstocks for conversion pathways such as renewable natural gas and hydrogen. This remains a long-term research and development goal.</p></div></div>
+<p class="small" style="margin-top:18px">The $500,000 pre-seed target is separate from the larger permanent-project planning estimate. The preliminary budget will be refined using engineering work and vendor quotations.</p></div></section>
+<section class="band" id="funding"><div class="wrap two"><div><div class="eyebrow">Funding</div><h2>Seeking $500,000 in pre-seed support.</h2><p>Solar Energy Hub is seeking early funding to advance the first development stage and reduce technical and project-planning uncertainty.</p><ul><li>Engineering and technical feasibility</li><li>Prototype and outdoor equipment evaluation</li><li>Site planning, permitting pathway, and pilot design</li><li>Instrumentation for cattle, forage, soil, and power data</li><li>Vendor quotes, research planning, and partnership development</li></ul><p class="small">Potential funding sources may include equity investment, grants, and strategic partnerships. The final funding structure and budget allocation remain subject to discussion and diligence.</p></div><aside class="callout"><div class="eyebrow">Initial target</div><div class="metric">$500,000</div><h3>Pre-seed development round</h3><p>Focused on engineering, prototype evaluation, and pilot readiness—not a claim that the entire permanent installation is funded.</p><a class="btn" href="mailto:info@solarenergyhubllc.com?subject=Solar%20Energy%20Hub%20Pre-seed%20Discussion">Discuss the opportunity</a></aside></div></section>
+<section id="team"><div class="wrap two"><div><div class="eyebrow">Founder</div><h2>Andrew Fraser</h2><p>Founder of Solar Energy Hub, LLC. Andrew is developing the company's agrivoltaics and rural-energy concept, including its business plan, energy model, pilot planning, and partner discussions.</p><p>His background includes more than 20 years in precision manufacturing, laboratory experience at the University of Missouri's Bond Life Sciences Center, and volunteer research-assistant experience with Missouri S&T's EcoCAR hydrogen fuel-cell and plug-in hybrid research program.</p></div><div class="bio"><h3>What we are building toward</h3><p>A Missouri-based development platform that explores how agricultural production, renewable electricity, energy storage, and future biomass-to-fuels research may work together.</p><p>We welcome conversations with research institutions, engineering and manufacturing partners, rural energy providers, grant specialists, and early-stage investors.</p></div></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Contact</div><h2>Start a conversation.</h2><p>For investor information, research discussions, engineering partnerships, or strategic collaboration:</p></div><div class="card"><h3>Andrew Fraser · Founder</h3><p><a href="mailto:info@solarenergyhubllc.com">info@solarenergyhubllc.com</a> · 573-864-8857</p><p>Columbia, Missouri</p><p><a href="https://www.linkedin.com/in/solarenergyhubllc/" target="_blank" rel="noopener">LinkedIn company profile</a></p></div></div></section>
+</main><footer><div class="wrap"><strong>Solar Energy Hub, LLC</strong><p>Columbia, Missouri</p><p><a href="mailto:info@solarenergyhubllc.com">info@solarenergyhubllc.com</a></p>
+<p class="disclaimer">This website describes a project in development. Technical specifications, capacity figures, costs, schedules, and performance estimates are planning assumptions unless independently verified and expressly identified otherwise. Partner discussions do not imply endorsement, approval, or a signed agreement. Any proposed university research or installation is subject to the university's review and required approvals. Nothing on this website is an offer to sell securities or a solicitation to buy securities.</p>
+<p class="disclaimer">Background references: <a href="https://www.helicalsolar.com/" target="_blank" rel="noopener">Helical Solar</a>; <a href="https://cafnr.missouri.edu/divisions/animal-sciences/animal-sciences-facilities/beef-research-and-teaching-farm/" target="_blank" rel="noopener">University of Missouri Beef Research and Teaching Farm</a>; <a href="https://moaes.missouri.edu/central-missouri-research-extension-and-education-center/south-farm/" target="_blank" rel="noopener">South Farm</a>; <a href="https://www.energy.gov/cmei/systems/agrivoltaics-solar-and-agriculture-co-location" target="_blank" rel="noopener">U.S. Department of Energy agrivoltaics overview</a>.</p></div></footer>
+</body></html>
